@@ -1,0 +1,7 @@
+{
+  "name": "zambezi-iron-sheets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zambezi Iron Sheets storefront and Netlify admin/order functions",
+  "dependencies": { "@netlify/blobs": "^8.1.0" }
+}
